@@ -64,14 +64,14 @@ export default function Page() {
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 20h18M6 16v-3M11 16V9M16 16V4" /></svg>
                 </div>
                 <h3>Why local search?</h3>
-                <p className="muted">There are N! possible orders. For a full day of deliveries that is far too many to check one by one.</p>
+                <p className="muted">With N stops there are N! possible visiting orders. For a full day of deliveries that is far too many to check one by one.</p>
               </Reveal>
               <Reveal className="card" delay={0.24}>
                 <div className="icon" aria-hidden>
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-8z" /></svg>
                 </div>
                 <h3>Why simulated annealing?</h3>
-                <p className="muted">It can climb out of local optima (bad traffic loops) and still ends close to the shortest route.</p>
+                <p className="muted">It can climb out of local optima (bad traffic loops), so it usually ends much closer to the shortest route than greedy search. It does not guarantee the best one.</p>
               </Reveal>
             </div>
 
@@ -79,8 +79,9 @@ export default function Page() {
               <Reveal>
                 <h3 style={{ fontSize: "1.5rem" }}>Brute force does not scale</h3>
                 <p className="muted" style={{ marginTop: 10 }}>
-                  25 stops already give about 1.6 × 10²⁵ orderings. At a billion routes per second,
-                  checking them all would take roughly 490 million years.
+                  25 stops already give 25! ≈ 1.6 × 10²⁵ visiting orders (half that many distinct loops,
+                  since a loop costs the same driven either way). At a billion routes per second,
+                  checking every order would take roughly 490 million years.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>
