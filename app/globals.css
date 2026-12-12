@@ -216,3 +216,15 @@ a.btn { display: inline-block; text-decoration: none; padding: 12px 22px; font-s
 .field input { width: 100%; min-width: 0; }
 .no-caps { text-transform: none; letter-spacing: 0; }
 
+/* Demo tabs with sliding pill */
+.tab {
+  position: relative; font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer;
+  padding: 7px 15px; border-radius: 999px; border: 1.5px solid var(--orange); background: transparent; color: var(--orange-deep);
+  transition: color 0.25s;
+}
+.tab:hover:not(.on):not(:disabled) { background: var(--orange-wash); }
+.tab.on { color: #fff; }
+.tab:disabled { cursor: not-allowed; opacity: 0.55; }
+.tab:disabled.on { opacity: 1; }
+.tab-pill { position: absolute; inset: -1.5px; border-radius: 999px; background: var(--orange); z-index: 0; }
+.tab-label { position: relative; z-index: 1; }
