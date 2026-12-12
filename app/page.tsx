@@ -34,6 +34,10 @@ export default function Page() {
                 <span className="tag">Traffic-aware cost</span>
                 <span className="tag">T₀ = 1000 · α = 0.995</span>
               </div>
+              <div className="hero-cta">
+                <a className="btn" href="#demo">Try it live →</a>
+                <a className="btn ghost" href="#formulation">How it works</a>
+              </div>
             </Reveal>
             <Reveal delay={0.2}>
               <HeroMap />
