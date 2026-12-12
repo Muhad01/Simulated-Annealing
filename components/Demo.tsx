@@ -399,7 +399,7 @@ export default function Demo() {
             <strong>Settings</strong>
             <button className="btn ghost" style={{ padding: "4px 12px", fontSize: "0.8rem" }} disabled={running}
               onClick={() => { setCfg(DEFAULTS); setTexts(toTexts(DEFAULTS)); }}>
-              Reset to slide values
+              Reset to default values
             </button>
           </div>
           {(["sa", "hc", "map"] as const).filter((g) => g === "map" || has(g)).map((g) => (
