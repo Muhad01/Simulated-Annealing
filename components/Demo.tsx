@@ -22,7 +22,8 @@ const COLOR: Record<Method, string> = { random: "#c9b29b", hc: "#8a6a4f", sa: "#
 
 type Settings = SAParams & { n: number; patience: number };
 type Key = keyof Settings;
-const DEFAULTS: Settings = { ...DEFAULT_SA, n: 25, patience: HC_PATIENCE };
+// Demo default α is slower than the slide value (0.995) so SA gets enough tries to beat hill climbing.
+const DEFAULTS: Settings = { ...DEFAULT_SA, alpha: 0.9999, n: 25, patience: HC_PATIENCE };
 
 const FIELDS: { key: Key; label: string; hint: string; group: Method | "map" }[] = [
   { key: "T0", label: "T₀ (start temperature)", hint: "any number above the stop temperature", group: "sa" },
